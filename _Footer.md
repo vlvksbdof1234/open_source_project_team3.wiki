@@ -30,7 +30,8 @@ ii) branch protection
 일반적으로 main(default) branch에는 pull request를 통하지 않고서는 merge를 막아두는 편입니다. 따라서 main에 merge를 하기 위해서는 pull request를 통한 팀원의 승인이 필요합니다.
 
 
-2. CI/CD with git action 
+2. CI/CD with git action
+
     i) CI
 프론트엔드 프레임워크를 사용하다보니, TDD를 위한 테스트 코드 작성이 적습니다. 수업 내용 때 배운 테스트 코드를 react환경에서 jest를 적용할 생각입니다.
 ref. [jest with react](https://brick-house.tistory.com/26)
