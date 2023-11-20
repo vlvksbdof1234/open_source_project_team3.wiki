@@ -22,7 +22,7 @@ _git을 통한 형상관리의 중요성이 프로젝트의 중대한 영향이 
 
 ## 프로젝트 진행
 
-1. git branch policy
+### 1. git branch policy
 
     i) issue number로 branch naming
 간결하게 issue에서 생성되는 issue number을 branch 이름으로 지정하여 사용하는 것으로 생각했으며, [git-flow](https://techblog.woowahan.com/2553/) 방식이 일반적으로 많이 쓰지만 프로젝트의 규모를 생각했을 때, 현재의 방식이 가장 적합하다고 판단되었습니다.
@@ -31,7 +31,7 @@ _git을 통한 형상관리의 중요성이 프로젝트의 중대한 영향이 
 일반적으로 main(default) branch에는 pull request를 통하지 않고서는 merge를 막아두는 편입니다. 따라서 main에 merge를 하기 위해서는 pull request를 통한 팀원의 승인이 필요합니다.
 
 
-2. CI/CD with git action
+### 2. CI/CD with git action
 
     i) CI
 프론트엔드 프레임워크를 사용하다보니, TDD를 위한 테스트 코드 작성이 적습니다. 수업 내용 때 배운 테스트 코드를 react환경에서 jest를 적용할 생각입니다.
